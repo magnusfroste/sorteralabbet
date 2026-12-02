@@ -81,24 +81,35 @@
     },
     pase: function (c) {
       return '<path d="M28 24h44l-4 64a4 4 0 0 1-4 4H36a4 4 0 0 1-4-4z" fill="' + c + '" stroke="#d3cdbd" stroke-width="2"/>' +
-             '<path d="M28 24l8-12h28l8 12z" fill="#fbf8f0" stroke="#d3cdbd" stroke-width="2"/>' +
-             '<circle cx="50" cy="62" r="9" fill="none" stroke="#c9bfa6" stroke-width="3"/>';
+             '<rect x="26" y="14" width="48" height="12" rx="3" fill="#e9e1cf" stroke="#bfb497" stroke-width="2"/>' +
+             '<path d="M30 20h40" stroke="#bfb497" stroke-width="2"/>' +
+             '<rect x="36" y="46" width="28" height="30" rx="3" fill="#fbf8f0" stroke="#bfb497" stroke-width="2"/>' +
+             '<path d="M40 70q10-16 20 0z" fill="#ffffff" stroke="#bfb497" stroke-width="1.5"/>' +
+             '<path d="M44 54h12" stroke="#bfb497" stroke-width="2.5" stroke-linecap="round"/>';
     },
     pase_liten: function (c) {
       return '<path d="M32 32h36l-3 50a6 6 0 0 1-6 5H41a6 6 0 0 1-6-5z" fill="' + c + '" stroke="#d3cdbd" stroke-width="2"/>' +
-             '<path d="M32 32l6-10h24l6 10z" fill="#fbf8f0" stroke="#d3cdbd" stroke-width="2"/>' +
-             '<path d="M44 60h12" stroke="#b7ab8e" stroke-width="3" stroke-linecap="round"/>';
+             '<rect x="30" y="22" width="40" height="11" rx="3" fill="#e9e1cf" stroke="#bfb497" stroke-width="2"/>' +
+             '<path d="M34 27h32" stroke="#bfb497" stroke-width="2"/>' +
+             '<rect x="39" y="48" width="22" height="22" rx="3" fill="#fbf8f0" stroke="#bfb497" stroke-width="2"/>' +
+             '<path d="M42 66q8-13 16 0z" fill="#ffffff" stroke="#bfb497" stroke-width="1.5"/>';
     },
     hog: function (c) {
-      var s = '<path d="M12 84c0-22 17-40 38-40s38 18 38 40z" fill="' + c + '"/>';
+      var s = '<path d="M12 84c0-22 17-40 38-40s38 18 38 40z" fill="' + c + '" stroke="rgba(60,50,30,.35)" stroke-width="2"/>';
+      [[8, 86], [92, 85], [16, 89], [86, 89]].forEach(function (p) {
+        s += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="2.6" fill="' + c + '" stroke="rgba(60,50,30,.35)" stroke-width="1"/>';
+      });
       [[34, 68], [50, 56], [64, 70], [44, 76], [58, 78], [26, 78], [70, 78]].forEach(function (p, i) {
         s += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (i % 2 ? 3.4 : 4.6) + '" fill="rgba(255,255,255,.45)"/>';
       });
       return s + '<path d="M12 84h76" stroke="#cbbf9e" stroke-width="3" stroke-linecap="round"/>';
     },
     kub: function (c) {
-      return '<path d="M30 44l20-12 20 12v26L50 82 30 70z" fill="' + c + '" stroke="#d9d2bd" stroke-width="2"/>' +
-             '<path d="M30 44l20 12 20-12M50 56v26" stroke="#d9d2bd" stroke-width="2" fill="none"/>';
+      return '<path d="M30 44l20-12 20 12v26L50 82 30 70z" fill="' + c + '" stroke="#a99f86" stroke-width="2.5" stroke-linejoin="round"/>' +
+             '<path d="M30 44l20 12v26L30 70z" fill="rgba(120,105,70,.14)"/>' +
+             '<path d="M70 44L50 56v26l20-12z" fill="rgba(120,105,70,.28)"/>' +
+             '<path d="M30 44l20 12 20-12M50 56v26" stroke="#a99f86" stroke-width="2" fill="none"/>' +
+             '<circle cx="44" cy="44" r="1.6" fill="#a99f86"/><circle cx="56" cy="42" r="1.6" fill="#a99f86"/><circle cx="50" cy="47" r="1.6" fill="#a99f86"/>';
     },
     trad: function (c) {
       return '<circle cx="50" cy="54" r="26" fill="none" stroke="' + c + '" stroke-width="9"/>' +
@@ -138,7 +149,7 @@
              '<path d="M40 24v16" stroke="rgba(255,255,255,.85)" stroke-width="3" stroke-linecap="round"/>';
     },
     pinne: function (c) {
-      return '<g transform="rotate(-18 50 54)"><rect x="22" y="46" width="56" height="16" rx="8" fill="' + c + '"/>' +
+      return '<g transform="rotate(-18 50 54)"><rect x="22" y="46" width="56" height="16" rx="8" fill="' + c + '" stroke="rgba(60,50,30,.4)" stroke-width="2"/>' +
              '<path d="M28 50h34" stroke="rgba(255,255,255,.35)" stroke-width="3" stroke-linecap="round"/></g>';
     },
     sked: function (c) {
